@@ -1,0 +1,50 @@
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+#watch{
+    width: 1000px;
+    height: 550px;
+    border: 4px double black;
+    text-align: center;
+    margin: 0px auto 0px auto;
+}
+
+h1{
+    margin: 0px;
+}
+p{
+    margin: 0px;
+}
+a{
+    text-decoration: none;
+    padding: 6px 18px 5px 18px;
+    text-transform: uppercase;
+    color: black;
+}
+li{
+    display: inline;
+    margin: 0px 3px;
+}
+#the{
+    border-bottom: 1px solid black;
+    border-top: 2px solid black;
+    padding: 15px;
+    width: 570px;
+    text-align: center;
+    margin: auto;
+    margin-top: 20px;
+}
+a:hover, a.no{
+    color:rgb(204, 51, 51);
+    background-color: white;
+}
+div{
+    margin-top: 20px;
+}
+#time{
+    margin: 20px auto;
+    text-align: center;
+    font-weight: normal;
+    width: 600px;
+}
